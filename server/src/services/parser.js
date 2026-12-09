@@ -2,7 +2,6 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import AdmZip from "adm-zip";
-import pdfParse from "pdf-parse";
 import mammoth from "mammoth";
 import { extractAndRedactPII } from "./pii.js";
 
@@ -280,6 +279,7 @@ export async function parseResumeBuffer(buffer, mimetype = "", originalname = ""
 
   if (fileType === "pdf") {
     try {
+      const { default: pdfParse } = await import("pdf-parse/lib/pdf-parse.js");
       const parsed = await pdfParse(buffer);
       rawText = (parsed.text || "").trim();
     } catch {

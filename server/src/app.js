@@ -24,8 +24,12 @@ export function createApp(deps = {}) {
 
   if (deps.waitForReady) {
     app.use(async (_req, _res, next) => {
-      await deps.waitForReady();
-      next();
+      try {
+        await deps.waitForReady();
+        next();
+      } catch (err) {
+        next(err);
+      }
     });
   }
 
