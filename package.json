@@ -5,7 +5,7 @@
   "description": "ATS-Friendly Resume Analyzer & Recruitment CRM",
   "scripts": {
     "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
-    "build": "npm --prefix client run build",
+    "build": "npm install --prefix server && npm install --prefix client && npm --prefix client run build",
     "test": "npm --prefix server test && npm --prefix client test",
     "test:e2e": "playwright test",
     "test:all": "npm test && npm run test:e2e",
