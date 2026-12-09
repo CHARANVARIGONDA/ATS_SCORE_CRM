@@ -1,0 +1,39 @@
+{
+  "name": "ats-analyzer-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "db:migrate": "node src/db/migrate.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "adm-zip": "^0.6.1",
+    "argon2": "^0.45.2",
+    "bcryptjs": "^3.0.2",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.7.5",
+    "groq-sdk": "^0.15.0",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mammoth": "^1.9.0",
+    "multer": "^1.4.5-lts.2",
+    "nodemailer": "^6.10.0",
+    "pdf-parse": "^1.1.1",
+    "pg": "^8.14.1"
+  },
+  "devDependencies": {
+    "docx": "^9.16.2",
+    "mailparser": "^3.15.2",
+    "pg-mem": "^3.0.3",
+    "smtp-server": "^3.21.9",
+    "supertest": "^7.0.0",
+    "vitest": "^3.0.8"
+  }
+}

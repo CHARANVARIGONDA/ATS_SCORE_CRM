@@ -1,0 +1,35 @@
+{
+  "hardSkills": {
+    "JavaScript": ["js", "ecmascript", "es6"],
+    "TypeScript": ["ts"],
+    "Node.js": ["node", "nodejs", "node.js"],
+    "React": ["reactjs", "react.js"],
+    "Express": ["expressjs", "express.js"],
+    "PostgreSQL": ["postgres", "psql", "pg"],
+    "Python": ["py", "python3"],
+    "Kubernetes": ["k8s", "kube"],
+    "Docker": ["docker", "containers", "containerization"],
+    "Machine Learning": ["ml", "machine learning"],
+    "Artificial Intelligence": ["ai", "genai", "llm", "llms"],
+    "SQL": ["sql", "mysql", "sqlite"],
+    "REST API": ["rest", "restful", "rest apis"],
+    "GraphQL": ["graphql", "gql"],
+    "Git": ["git", "github", "gitlab"],
+    "CI/CD": ["ci/cd", "cicd", "github actions", "jenkins"],
+    "AWS": ["amazon web services", "aws"],
+    "Redis": ["redis"],
+    "MongoDB": ["mongo", "mongodb"],
+    "Microservices": ["microservices", "microservice"],
+    "Testing": ["vitest", "jest", "playwright", "cypress", "unit testing"],
+    "Java": ["java", "spring", "spring boot"],
+    "Go": ["golang", "go"],
+    "Terraform": ["terraform", "iac"],
+    "Linux": ["linux", "ubuntu", "bash"]
+  },
+  "softSkills": {
+    "Communication": ["communication", "stakeholder management", "presentation"],
+    "Leadership": ["leadership", "mentoring", "team lead", "mentorship"],
+    "Problem Solving": ["problem solving", "troubleshooting", "debugging"],
+    "Collaboration": ["collaboration", "teamwork", "cross-functional", "agile", "scrum"]
+  }
+}

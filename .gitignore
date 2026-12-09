@@ -1,0 +1,11 @@
+node_modules/
+.env
+server/.env
+backups/
+screenshots/
+test-results/
+playwright-report/
+client/dist/
+
+# Uploaded resumes and generated files
+server/uploads/
