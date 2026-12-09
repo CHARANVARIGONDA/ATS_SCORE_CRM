@@ -1,5 +1,6 @@
 import crypto from "node:crypto";
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import express from "express";
@@ -10,7 +11,9 @@ import { scoreResumeDeterministic, SCORING_VERSION } from "../services/scoring.j
 import { getGeminiStructuredTips } from "../services/llm.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-export const UPLOADS_DIR = path.resolve(__dirname, "../../uploads");
+export const UPLOADS_DIR = process.env.VERCEL
+  ? path.join(os.tmpdir(), "ats-uploads")
+  : path.resolve(__dirname, "../../uploads");
 
 const upload = multer({
   storage: multer.memoryStorage(),
